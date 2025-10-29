@@ -1,0 +1,12 @@
+{
+  "dashboard": {
+    "id": null,
+    "title": "AWS Network Monitoring",
+    "panels": [
+      {"type": "graph", "title": "CPU Usage", "targets": [{"expr": "cpu_usage_percent"}]},
+      {"type": "graph", "title": "Memory Usage", "targets": [{"expr": "memory_usage_percent"}]},
+      {"type": "graph", "title": "Network Sent", "targets": [{"expr": "network_sent_bytes"}]},
+      {"type": "graph", "title": "Network Received", "targets": [{"expr": "network_received_bytes"}]}
+    ]
+  }
+}
